@@ -1,0 +1,32 @@
+[
+	uuid (3382fdc3-8528-4c2e-9b87-81bcf0013d58), // You must change this when you change the interface
+		version(1.0)
+]
+interface logging
+{
+
+	int LoginLog([in] handle_t h,
+		[in, string] const wchar_t* szServer,
+		[in, string] const wchar_t* szUsername,
+		[in, string] const wchar_t* szPassword
+	);
+
+	int WriteCoilLog([in] handle_t h,
+		[in, string] const wchar_t* szAddress,
+		[in, string] const wchar_t* szValue
+	);
+
+	int WriteRegisterLog([in] handle_t h,
+		[in, string] const wchar_t* szAddress,
+		[in, string] const wchar_t* szValue
+	);
+
+	int RenameLog([in] handle_t h,
+		[in, string] const wchar_t* szSource
+	);
+
+	int DeleteLog([in] handle_t h,
+		[in, string] const wchar_t* szFilePath
+	);
+
+}

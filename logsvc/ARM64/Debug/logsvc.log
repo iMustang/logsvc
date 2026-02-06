@@ -1,0 +1,11 @@
+﻿  64 bit Processing .\logging.idl
+  logging.idl
+  logging.cpp
+  logsvc.cpp
+E:\logsvc\logsvc\logsvc\logging.cpp(52,71): warning C4267: “参数”: 从“size_t”转换到“DWORD”，可能丢失数据
+E:\logsvc\logsvc\logsvc\logging.cpp(112,71): warning C4267: “参数”: 从“size_t”转换到“DWORD”，可能丢失数据
+E:\logsvc\logsvc\logsvc\logging.cpp(172,71): warning C4267: “参数”: 从“size_t”转换到“DWORD”，可能丢失数据
+E:\logsvc\logsvc\logsvc\logsvc.cpp(81,6): warning C4326: “wmain”的返回类型应为“int”而非“void”
+  正在生成代码...
+  logging_s.c
+  logsvc.vcxproj -> E:\logsvc\logsvc\ARM64\Debug\logsvc.exe

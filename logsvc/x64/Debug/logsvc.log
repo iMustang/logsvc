@@ -1,0 +1,3 @@
+﻿  logsvc.cpp
+C:\Users\whoami\Desktop\logsvc\logsvc\logsvc.cpp(81,1): warning C4326: “wmain”的返回类型应为“int”而非“void”
+  logsvc.vcxproj -> C:\Users\whoami\Desktop\logsvc\x64\Debug\logsvc.exe
